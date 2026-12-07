@@ -4,6 +4,7 @@
 
 ## 最新一期
 
+- [2026-W50](./reports/2026-W50-open-source-skills.md)（第 7 期）
 - [2026-W49](./reports/2026-W49-open-source-skills.md)（第 6 期）
 - [2026-W48](./reports/2026-W48-open-source-skills.md)（第 5 期）
 - [2026-W47](./reports/2026-W47-open-source-skills.md)（第 4 期）
@@ -13,8 +14,8 @@
 
 ## Demo
 
-- [Agent Skills 渐进披露](./demos/demo-01-agent-skills.html)（W49 更新）
-- [browser-use MCP 流](./demos/demo-02-browser-use.html)（W49 更新）
-- [Context7](./demos/demo-03-context7.html)（W49 更新）
+- [Agent Skills 渐进披露](./demos/demo-01-agent-skills.html)（W50 更新）
+- [browser-use MCP 流](./demos/demo-02-browser-use.html)（W50 更新）
+- [Context7](./demos/demo-03-context7.html)（W50 更新）
 
 欢迎二次开发与引用。
